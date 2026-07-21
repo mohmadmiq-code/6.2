@@ -1,0 +1,87 @@
+{
+  "lesson": "6.2",
+  "course": "STAT 102",
+  "platform": "Core Up",
+  "offline": true,
+  "policy": {
+    "first_wrong": "تشخيص موجّه للفرع المخطئ فقط دون كشف الإجابة",
+    "second_wrong": "مراجعة إجابة الطالب ثم الحل الكامل خطوة بخطوة للفرع نفسه",
+    "buttons": [
+      "اشرح أكثر",
+      "اعرض القاعدة",
+      "مثال مشابه",
+      "اعرض الحل"
+    ],
+    "graph_mode": "تمثيل دالة الكتلة بخطوط رأسية رفيعة منفصلة",
+    "math": "MathJax محلي واتجاه المعادلات من اليسار إلى اليمين"
+  },
+  "questions": [
+    {
+      "id": "62_pmf_constant_table_graph",
+      "skills": [
+        "pmf_constant",
+        "pmf_table",
+        "pmf_probability",
+        "pmf_graph"
+      ]
+    },
+    {
+      "id": "62_expectation_variance_linear",
+      "skills": [
+        "expectation",
+        "variance",
+        "standard_deviation",
+        "linear_expectation",
+        "linear_variance"
+      ]
+    },
+    {
+      "id": "62_bernoulli",
+      "skills": [
+        "bernoulli_identification",
+        "bernoulli_complement",
+        "bernoulli_expectation",
+        "bernoulli_standard_deviation"
+      ]
+    },
+    {
+      "id": "62_binomial",
+      "skills": [
+        "binomial_identification",
+        "binomial_exact",
+        "binomial_compound",
+        "binomial_expectation",
+        "binomial_standard_deviation"
+      ]
+    },
+    {
+      "id": "62_geometric",
+      "skills": [
+        "geometric_identification",
+        "geometric_exact",
+        "geometric_waiting",
+        "geometric_expectation",
+        "geometric_standard_deviation"
+      ]
+    },
+    {
+      "id": "62_hypergeometric",
+      "skills": [
+        "hypergeometric_identification",
+        "hypergeometric_support",
+        "hypergeometric_exact",
+        "hypergeometric_compound"
+      ]
+    },
+    {
+      "id": "62_poisson",
+      "skills": [
+        "poisson_identification",
+        "poisson_exact",
+        "poisson_compound",
+        "poisson_expectation",
+        "poisson_standard_deviation"
+      ]
+    }
+  ]
+}
